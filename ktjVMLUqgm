@@ -1,0 +1,13 @@
+```python
+import random
+
+animals = ['dog', 'cat', 'rabbit', 'hamster', 'goldfish']
+random_animal = random.choice(animals)
+
+if random_animal == 'dog':
+    print("Woof woof!")
+elif random_animal == 'cat':
+    print("Meow!")
+else:
+    print("I am a", random_animal)
+```
